@@ -15,6 +15,7 @@ bool verifyLatticeProperty = true;
 bool latticePropertyCounter = false;
 bool limodsat = false;
 bool zblimodsat = false;
+bool zbncount = false;
 bool hasOnnx = false;
 bool ineqcons = false;
 bool ineqsat = false;
@@ -81,6 +82,9 @@ void onlyIntermediateSteps()
 
         for ( size_t outIdx = 0; outIdx < zbms.getOutputDimension(); outIdx++ )
             zbms.printZBmodsatFile((unsigned) outIdx);
+
+        if ( zbncount )
+            std::cout << "neuron_count:" << " " << zbms.getNeuronCount();
     }
     else
     {
@@ -217,6 +221,8 @@ int main(int argc, char **argv)
             limodsat = true;
         else if ( arg.compare("-zblimodsat") == 0 )
             zblimodsat = true;
+        else if ( arg.compare("-zbncount") == 0 )
+            zbncount = true;
         else if ( arg.compare("-ineqcons") == 0 )
         {
             argNum++;

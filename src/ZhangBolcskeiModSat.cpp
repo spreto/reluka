@@ -103,6 +103,7 @@ void ZhangBolcskeiModSat::net2limodsatRec(const std::vector<unsigned>& stretchin
                 lpData.insert(lpData.begin()+i, stretch-1, lpData.at(i));
                 i += stretch;
             }
+            ncount += 1;
 
             pwl2limodsat::LinearPiece linearFunction(lpData, inputVariables, vm);
             linearFunction.representModsat();
@@ -127,6 +128,7 @@ void ZhangBolcskeiModSat::net2limodsatRec(const std::vector<unsigned>& stretchin
             {
                 lpData.insert(lpData.begin()+i, stretch-1, lpData.at(i));
                 i += stretch;
+                ncount += stretch;
             }
 
             NodeCoefficient maximum = 0;
@@ -165,6 +167,7 @@ void ZhangBolcskeiModSat::net2limodsatRec(const std::vector<unsigned>& stretchin
 
 void ZhangBolcskeiModSat::net2limodsat()
 {
+    ncount += neuralNetwork.at(0).at(0).size()-1;
     std::vector<unsigned> stretchingNumbers(neuralNetwork.at(0).at(0).size()-1, 1);
     std::vector<pwl2limodsat::Variable> inputVariables;
 

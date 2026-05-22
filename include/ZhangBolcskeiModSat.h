@@ -19,6 +19,7 @@ class ZhangBolcskeiModSat
                             std::string onnxFileName);
         size_t getInputDimension() { return neuralNetwork.front().at(0).size()-1; }
         size_t getOutputDimension() { return neuralNetwork.back().size(); }
+        size_t getNeuronCount() { return ncount; }
         void representZBmodsat();
         void printZBmodsatFile(unsigned outIdx);
 
@@ -27,6 +28,7 @@ class ZhangBolcskeiModSat
         NeuralNetworkData neuralNetwork;
         pwl2limodsat::VariableManager *vm;
 
+        size_t ncount = 0;
         std::vector<unsigned> nnOutputIndexes;
         std::vector<lukaFormula::Formula> outputFormulaRep;
         lukaFormula::ModsatSet outputModsatRep;
