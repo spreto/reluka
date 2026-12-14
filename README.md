@@ -4,6 +4,9 @@
 
 ## Theoretical Reference
 
+Preto, S. and Finger, M. 2025. Regional, lattice and logical representations of neural networks. In Cynthia Kop & Helida Salles Santos, editors: *Proceedings of the 19th International Workshop on Logical and Semantic Frameworks, with Applications (LSFA 2024)*, *Electronic Proceedings in Theoretical Computer Science* 421, pp. 64–79.\
+[doi.org/10.4204/EPTCS.421.4](https://doi.org/10.4204/EPTCS.421.4)
+
 Preto, S. and Finger, M. 2023. Effective reasoning over neural networks using Łukasiewicz logic. In Pascal Hitzler, Md Kamruzzaman Sarker & Aaron Eberhart, editors: *Compendium of Neurosymbolic Artificial Intelligence*, chapter 28, *Frontiers in Artificial Intelligence and Applications* 369, IOS Press, pp. 609–630.
 [doi.org/10.3233/FAIA230160](https://doi.org/10.3233/FAIA230160)
 
